@@ -39,7 +39,7 @@ function MedicineDetail() {
   return (
     <div className="min-h-screen flex flex-col bg-background">
       <Header />
-      <main className="flex-1 mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8 py-8">
+      <main className="flex-1 mx-auto w-full max-w-[1400px] px-4 sm:px-6 lg:px-8 py-8">
         <nav className="text-xs text-muted-foreground mb-6">
           <Link to="/" className="hover:text-primary">Home</Link> /{" "}
           <Link to="/medicines" className="hover:text-primary">Medicines</Link> /{" "}

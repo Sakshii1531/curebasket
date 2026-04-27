@@ -1,16 +1,16 @@
 import { Link } from "@tanstack/react-router";
 import { Search, ShoppingCart, User, Menu } from "lucide-react";
-import logo from "@/logo1.png";
+import logo from "../assets/logo1.png";
 
 export function Header() {
   return (
     <header className="sticky top-0 z-40 w-full border-b border-border bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/80">
-      <div className="mx-auto flex h-16 max-w-7xl items-center gap-4 px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto flex h-24 max-w-[1400px] items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
         <Link to="/" className="flex items-center shrink-0">
-          <img src={logo} alt="CureBasket" className="h-10 w-auto" />
+          <img src={logo} alt="CureBasket" className="h-14 w-auto" />
         </Link>
 
-        <div className="hidden md:flex flex-1 max-w-xl">
+        <div className="hidden md:flex flex-1 max-w-lg">
           <div className="relative w-full">
             <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-muted-foreground" />
             <input
@@ -22,7 +22,7 @@ export function Header() {
           </div>
         </div>
 
-        <nav className="hidden lg:flex items-center gap-6 text-sm font-medium">
+        <nav className="hidden lg:flex items-center gap-6 text-base font-medium">
           <Link to="/medicines" className="text-foreground/80 hover:text-primary transition-colors" activeProps={{ className: "text-primary" }}>
             Medicines
           </Link>
@@ -34,14 +34,14 @@ export function Header() {
           </Link>
         </nav>
 
-        <div className="flex items-center gap-2 ml-auto">
+        <div className="flex items-center gap-2">
           <Link to="/cart" className="relative inline-flex h-9 w-9 items-center justify-center rounded-md hover:bg-muted transition-colors" aria-label="Cart">
             <ShoppingCart className="h-5 w-5" />
             <span className="absolute -top-1 -right-1 flex h-4 min-w-4 items-center justify-center rounded-full bg-accent px-1 text-[10px] font-semibold text-accent-foreground">
               2
             </span>
           </Link>
-          <Link to="/dashboard" className="hidden sm:inline-flex h-9 items-center gap-1.5 rounded-md border border-input bg-background px-3 text-sm font-medium hover:bg-muted transition-colors">
+          <Link to="/dashboard" className="hidden sm:inline-flex h-9 items-center gap-1.5 rounded-md border border-input bg-background px-3 text-base font-medium hover:bg-muted transition-colors">
             <User className="h-4 w-4" />
             Account
           </Link>
